@@ -1,26 +1,8 @@
-from typing import Any, Optional
+from __future__ import annotations
+
+from typing import Any
+
 from pydantic import BaseModel, Field
-
-
-class SourceRef(BaseModel):
-    file_path: str
-    start_line: int | None = None
-    end_line: int | None = None
-    score: float | None = None
-
-
-class AskRequest(BaseModel):
-    question: str = Field(..., min_length=3, max_length=12000)
-
-
-class AskResponse(BaseModel):
-    answer: str
-    sources: list[SourceRef] = []
-    guardrail_status: str = "passed"
-
-
-class ReviewRequest(BaseModel):
-    diff_text: str = Field(..., min_length=3, max_length=20000)
 
 
 class Finding(BaseModel):
@@ -39,8 +21,8 @@ class ReviewResponse(BaseModel):
 
 
 class TestGenerationRequest(BaseModel):
-    jira_id: Optional[str] = None
-    story_text: Optional[str] = None
+    jira_id: str | None = None
+    story_text: str | None = None
 
 
 class TestGenerationResponse(BaseModel):
@@ -68,12 +50,55 @@ class ReleaseReadinessResponse(BaseModel):
     recommendation: str
 
 
-class IngestRequest(BaseModel):
-    source_path: str = "sample_project"
-    reset: bool = False
+class GitHubRepoInfo(BaseModel):
+    name: str
+    name_with_owner: str
+    url: str | None = None
+    private: bool = False
+    default_branch: str = "main"
 
 
-class IngestResponse(BaseModel):
-    indexed_chunks: int
-    collection_name: str
-    source_path: str
+class GitHubRepoListResponse(BaseModel):
+    owner: str
+    repos: list[GitHubRepoInfo]
+
+
+class GitHubPullRequestInfo(BaseModel):
+    number: int
+    title: str
+    state: str = "open"
+    url: str | None = None
+    author: str | None = None
+
+
+class GitHubPullRequestListResponse(BaseModel):
+    owner: str
+    repo: str
+    pull_requests: list[GitHubPullRequestInfo]
+    raw_response_preview: str | None = None
+
+
+class MCPRepoQuestionRequest(BaseModel):
+    owner: str = Field(default="chetan-kumar-08", min_length=1)
+    repo: str = Field(..., min_length=1)
+    question: str = Field(..., min_length=3, max_length=12000)
+    branch: str | None = None
+
+
+class MCPRepoQuestionResponse(BaseModel):
+    answer: str
+    owner: str
+    repo: str
+    mcp_tools_used: list[str]
+    sources: list[str]
+    retrieval_mode: str
+
+
+class MCPPullRequestReviewRequest(BaseModel):
+    owner: str = Field(default="chetan-kumar-08", min_length=1)
+    repo: str = Field(..., min_length=1)
+    pr_number: int = Field(..., ge=1)
+
+
+class MCPToolsResponse(BaseModel):
+    tools: list[dict[str, Any]]

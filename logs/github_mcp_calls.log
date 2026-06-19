@@ -1,0 +1,629 @@
+2026-06-19 19:32:03,237 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:32:03 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:32:03,239 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:32:03 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:32:04,290 | INFO | MCP LIST_TOOLS | success | elapsed_ms=1052.85 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:32:04 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=1052.85 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:32:04,297 | INFO | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 19:32:04 | INFO | github_mcp_calls | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 19:32:04,298 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:32:04 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:32:05,779 | INFO | MCP RESULT | tool=search_repositories | elapsed_ms=1481.68 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 19:32:05 | INFO | github_mcp_calls | MCP RESULT | tool=search_repositories | elapsed_ms=1481.68 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 19:43:21,690 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:43:21 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:43:21,692 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:43:21 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:43:22,749 | INFO | MCP LIST_TOOLS | success | elapsed_ms=1059.0 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:43:22 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=1059.0 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:43:22,756 | INFO | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 19:43:22 | INFO | github_mcp_calls | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 19:43:22,758 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:43:22 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:43:24,077 | INFO | MCP RESULT | tool=search_repositories | elapsed_ms=1320.92 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 19:43:24 | INFO | github_mcp_calls | MCP RESULT | tool=search_repositories | elapsed_ms=1320.92 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 19:44:00,635 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:44:00 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:44:00,637 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:00 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:01,463 | INFO | MCP LIST_TOOLS | success | elapsed_ms=827.62 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:44:01 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=827.62 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:44:01,472 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project Where"
+}
+2026-06-19 19:44:01 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project Where"
+}
+2026-06-19 19:44:01,475 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:01 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:02,782 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1309.31 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:02 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1309.31 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:02,787 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project AuthService"
+}
+2026-06-19 19:44:02 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project AuthService"
+}
+2026-06-19 19:44:02,789 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:02 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:03,972 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1185.01 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:03 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1185.01 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:03,975 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project AuthRest"
+}
+2026-06-19 19:44:03 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project AuthRest"
+}
+2026-06-19 19:44:03,979 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:03 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:05,129 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1151.57 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:05 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1151.57 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:05,135 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project TokenValidator"
+}
+2026-06-19 19:44:05 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project TokenValidator"
+}
+2026-06-19 19:44:05,137 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:05 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:06,310 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1174.96 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:06 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1174.96 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:06,314 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project auth"
+}
+2026-06-19 19:44:06 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project auth"
+}
+2026-06-19 19:44:06,317 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:06 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:07,511 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1195.53 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:07 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1195.53 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:07,515 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project authentication"
+}
+2026-06-19 19:44:07 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project authentication"
+}
+2026-06-19 19:44:07,517 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:07 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:08,895 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1379.87 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:08 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1379.87 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:08,901 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project login"
+}
+2026-06-19 19:44:08 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project login"
+}
+2026-06-19 19:44:08,903 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:08 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:10,307 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1406.43 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:10 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1406.43 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:10,311 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project token"
+}
+2026-06-19 19:44:10 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project token"
+}
+2026-06-19 19:44:10,313 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:10 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:11,505 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1193.7 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:11 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1193.7 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:11,509 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project jwt"
+}
+2026-06-19 19:44:11 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project jwt"
+}
+2026-06-19 19:44:11,511 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:11 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:12,982 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1472.61 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:12 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1472.61 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:12,986 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project security"
+}
+2026-06-19 19:44:12 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project security"
+}
+2026-06-19 19:44:12,988 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:12 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:14,066 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1080.14 | preview=failed to search code with query 'repo:chetan-kumar-08/sdlc-sample-project security': GitHub API rate limit exceeded. Retry after 48s.
+2026-06-19 19:44:14 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1080.14 | preview=failed to search code with query 'repo:chetan-kumar-08/sdlc-sample-project security': GitHub API rate limit exceeded. Retry after 48s.
+2026-06-19 19:44:14,071 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?"
+}
+2026-06-19 19:44:14 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?"
+}
+2026-06-19 19:44:14,073 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:14 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:15,085 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1013.99 | preview=failed to search code with query 'repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?': GitHub API rate limit exceeded. Retry after 47s.
+2026-06-19 19:44:15 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1013.99 | preview=failed to search code with query 'repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?': GitHub API rate limit exceeded. Retry after 47s.
+2026-06-19 19:44:15,090 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/AuthRest.java",
+  "branch": "main"
+}
+2026-06-19 19:44:15 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/AuthRest.java",
+  "branch": "main"
+}
+2026-06-19 19:44:15,092 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:15 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:17,371 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2281.67 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 19:44:17 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2281.67 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 19:44:17,376 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/AuthService.java",
+  "branch": "main"
+}
+2026-06-19 19:44:17 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/AuthService.java",
+  "branch": "main"
+}
+2026-06-19 19:44:17,378 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:17 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:19,346 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=1969.72 | preview=successfully downloaded text file (SHA: a5127b60b521873d7870f97b7177abe1dc70feca)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/auth/AuthService.java\n\npackage com.demo.auth;\n\npublic class AuthService {\n    private final TokenValidator tokenValidator;\n\n    public AuthService(TokenValidator tokenValidator) {\n        this.tokenValidator = tokenValidator;\n    }\n\n    public AuthResult authenticate(String bearerToken) {\n        if (bearerToken == null || bearerToken.isBlank()) {\n            return AuthResult.unauthorized("Missing bearer token");\n        }\n\n        boolean valid = tokenValidator.validate(bearerToken);\n        if (!valid) {\n            return AuthResult.unauthorized("Invalid token");\n        }\n\n        return AuthResult.success();\n    }\n}
+2026-06-19 19:44:19 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=1969.72 | preview=successfully downloaded text file (SHA: a5127b60b521873d7870f97b7177abe1dc70feca)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/auth/AuthService.java\n\npackage com.demo.auth;\n\npublic class AuthService {\n    private final TokenValidator tokenValidator;\n\n    public AuthService(TokenValidator tokenValidator) {\n        this.tokenValidator = tokenValidator;\n    }\n\n    public AuthResult authenticate(String bearerToken) {\n        if (bearerToken == null || bearerToken.isBlank()) {\n            return AuthResult.unauthorized("Missing bearer token");\n        }\n\n        boolean valid = tokenValidator.validate(bearerToken);\n        if (!valid) {\n            return AuthResult.unauthorized("Invalid token");\n        }\n\n        return AuthResult.success();\n    }\n}
+2026-06-19 19:44:19,351 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/TokenValidator.java",
+  "branch": "main"
+}
+2026-06-19 19:44:19 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/TokenValidator.java",
+  "branch": "main"
+}
+2026-06-19 19:44:19,353 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:19 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:21,593 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2241.99 | preview=successfully downloaded text file (SHA: ab12d8d8cd1f8d32fc10e1a374f24a6dedb55131)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/auth/TokenValidator.java\n\npackage com.demo.auth;\n\npublic interface TokenValidator {\n    boolean validate(String token);\n}
+2026-06-19 19:44:21 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2241.99 | preview=successfully downloaded text file (SHA: ab12d8d8cd1f8d32fc10e1a374f24a6dedb55131)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/auth/TokenValidator.java\n\npackage com.demo.auth;\n\npublic interface TokenValidator {\n    boolean validate(String token);\n}
+2026-06-19 19:47:03,944 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:47:03 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:47:03,945 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:47:03 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:47:04,776 | INFO | MCP LIST_TOOLS | success | elapsed_ms=832.03 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:47:04 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=832.03 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:47:04,785 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/ai-sdlc-command-center How github mcp server is handled and used in this project?"
+}
+2026-06-19 19:47:04 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/ai-sdlc-command-center How github mcp server is handled and used in this project?"
+}
+2026-06-19 19:47:04,785 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:47:04 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:47:05,988 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1203.57 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:47:05 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1203.57 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:28,666 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:49:28 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:49:28,667 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:28 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:29,507 | INFO | MCP LIST_TOOLS | success | elapsed_ms=841.64 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:49:29 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=841.64 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:49:29,515 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project PaymentService"
+}
+2026-06-19 19:49:29 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project PaymentService"
+}
+2026-06-19 19:49:29,517 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:29 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:30,908 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1392.26 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:30 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1392.26 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:30,912 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project PaymentGateway"
+}
+2026-06-19 19:49:30 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project PaymentGateway"
+}
+2026-06-19 19:49:30,914 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:30 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:32,075 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1163.17 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:32 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1163.17 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:32,080 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project payment"
+}
+2026-06-19 19:49:32 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project payment"
+}
+2026-06-19 19:49:32,080 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:32 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:33,215 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1134.93 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:33 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1134.93 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:33,219 | INFO | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project How payment is handled and used in this project?"
+}
+2026-06-19 19:49:33 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project How payment is handled and used in this project?"
+}
+2026-06-19 19:49:33,222 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:33 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:34,377 | INFO | MCP RESULT | tool=search_code | elapsed_ms=1157.2 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:34 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1157.2 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:34,381 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentGateway.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:34 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentGateway.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:34,383 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:36,670 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2289.06 | preview=successfully downloaded text file (SHA: c83fd00138a2d8c1af2b8fa73ba6b8355e580be8)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentGateway.java\n\npackage com.demo.payment;\n\npublic interface PaymentGateway {\n    PaymentResult charge(String userId, int amount);\n}
+2026-06-19 19:49:36 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2289.06 | preview=successfully downloaded text file (SHA: c83fd00138a2d8c1af2b8fa73ba6b8355e580be8)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentGateway.java\n\npackage com.demo.payment;\n\npublic interface PaymentGateway {\n    PaymentResult charge(String userId, int amount);\n}
+2026-06-19 19:49:36,674 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentResult.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:36 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentResult.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:36,677 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:36 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:38,537 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=1862.25 | preview=successfully downloaded text file (SHA: 256e445597af26369e9d68b426bc227edafc4973)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentResult.java\n\npackage com.demo.payment;\n\npublic class PaymentResult {\n    private final boolean success;\n    private final String message;\n\n    private PaymentResult(boolean success, String message) {\n        this.success = success;\n        this.message = message;\n    }\n\n    public static PaymentResult success() {\n        return new PaymentResult(true, "Payment successful");\n    }\n\n    public static PaymentResult failed(String message) {\n        return new PaymentResult(false, message);\n    }\n\n    public boolean isSuccess() {\n        return success;\n    }\n\n    public String getMessage() {\n        return message;\n    }\n}
+2026-06-19 19:49:38 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=1862.25 | preview=successfully downloaded text file (SHA: 256e445597af26369e9d68b426bc227edafc4973)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentResult.java\n\npackage com.demo.payment;\n\npublic class PaymentResult {\n    private final boolean success;\n    private final String message;\n\n    private PaymentResult(boolean success, String message) {\n        this.success = success;\n        this.message = message;\n    }\n\n    public static PaymentResult success() {\n        return new PaymentResult(true, "Payment successful");\n    }\n\n    public static PaymentResult failed(String message) {\n        return new PaymentResult(false, message);\n    }\n\n    public boolean isSuccess() {\n        return success;\n    }\n\n    public String getMessage() {\n        return message;\n    }\n}
+2026-06-19 19:49:38,543 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentService.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:38 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentService.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:38,544 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:38 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:40,387 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=1844.94 | preview=successfully downloaded text file (SHA: 182b6f23f1ae78bb122078a35063af48fb983e53)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentService.java\n\npackage com.demo.payment;\n\npublic class PaymentService {\n    private final PaymentGateway gateway;\n\n    public PaymentService(PaymentGateway gateway) {\n        this.gateway = gateway;\n    }\n\n    public PaymentResult charge(String userId, int amount) {\n        if (userId == null || userId.isBlank()) {\n            return PaymentResult.failed("Missing user id");\n        }\n        if (amount <= 0) {\n            return PaymentResult.failed("Amount must be positive");\n        }\n        return gateway.charge(userId, amount);\n    }\n}
+2026-06-19 19:49:40 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=1844.94 | preview=successfully downloaded text file (SHA: 182b6f23f1ae78bb122078a35063af48fb983e53)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentService.java\n\npackage com.demo.payment;\n\npublic class PaymentService {\n    private final PaymentGateway gateway;\n\n    public PaymentService(PaymentGateway gateway) {\n        this.gateway = gateway;\n    }\n\n    public PaymentResult charge(String userId, int amount) {\n        if (userId == null || userId.isBlank()) {\n            return PaymentResult.failed("Missing user id");\n        }\n        if (amount <= 0) {\n            return PaymentResult.failed("Amount must be positive");\n        }\n        return gateway.charge(userId, amount);\n    }\n}
+2026-06-19 19:51:33,301 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:51:33 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:51:33,302 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:33 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:34,115 | INFO | MCP LIST_TOOLS | success | elapsed_ms=814.05 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:51:34 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=814.05 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:51:34,122 | INFO | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:51:34 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:51:34,124 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:35,293 | INFO | MCP RESULT | tool=list_pull_requests | elapsed_ms=1171.45 | preview=[]
+2026-06-19 19:51:35 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1171.45 | preview=[]
+2026-06-19 19:51:35,296 | INFO | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center"
+}
+2026-06-19 19:51:35 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center"
+}
+2026-06-19 19:51:35,298 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:35 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:36,379 | INFO | MCP RESULT | tool=list_pull_requests | elapsed_ms=1082.51 | preview=[]
+2026-06-19 19:51:36 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1082.51 | preview=[]
+2026-06-19 19:52:12,148 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:52:12 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:52:12,149 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:12 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:12,998 | INFO | MCP LIST_TOOLS | success | elapsed_ms=850.28 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:52:12 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=850.28 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:52:13,004 | INFO | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:52:13 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:52:13,006 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:13 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:14,221 | INFO | MCP RESULT | tool=list_pull_requests | elapsed_ms=1217.73 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 19:52:14 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1217.73 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 19:52:21,960 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:52:21 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:52:21,961 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:21 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:22,794 | INFO | MCP LIST_TOOLS | success | elapsed_ms=835.1 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:52:22 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=835.1 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:52:22,802 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pull_number": 1,
+  "method": "get"
+}
+2026-06-19 19:52:22 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pull_number": 1,
+  "method": "get"
+}
+2026-06-19 19:52:22,803 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:22 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:23,555 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=752.26 | preview=missing required parameter: pullNumber
+2026-06-19 19:52:23 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=752.26 | preview=missing required parameter: pullNumber
+2026-06-19 19:57:17,773 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:57:17 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:57:17,774 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:17 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:18,595 | INFO | MCP LIST_TOOLS | success | elapsed_ms=821.83 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:57:18 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=821.83 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:57:18,603 | INFO | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:57:18 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:57:18,604 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:18 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:19,886 | INFO | MCP RESULT | tool=list_pull_requests | elapsed_ms=1283.49 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 19:57:19 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1283.49 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 19:57:23,959 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 19:57:23 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:57:23,960 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:23 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:24,774 | INFO | MCP LIST_TOOLS | success | elapsed_ms=814.74 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:57:24 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=814.74 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:57:24,781 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get"
+}
+2026-06-19 19:57:24 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get"
+}
+2026-06-19 19:57:24,783 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:24 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:26,130 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=1348.06 | preview={"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"mergeable_state":"clean","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"additions":1566,"deletions":216,"changed_files":54,"commits":1,"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}
+2026-06-19 19:57:26 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=1348.06 | preview={"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"mergeable_state":"clean","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"additions":1566,"deletions":216,"changed_files":54,"commits":1,"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}
+2026-06-19 20:12:25,293 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 20:12:25 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 20:12:25,295 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:25 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:26,053 | INFO | MCP LIST_TOOLS | success | elapsed_ms=759.53 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:26 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=759.53 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:26,059 | INFO | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 20:12:26 | INFO | github_mcp_calls | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 20:12:26,061 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:26 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:27,326 | INFO | MCP RESULT | tool=search_repositories | elapsed_ms=1267.03 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":1,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 20:12:27 | INFO | github_mcp_calls | MCP RESULT | tool=search_repositories | elapsed_ms=1267.03 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":1,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 20:12:34,191 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 20:12:34,193 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:34,976 | INFO | MCP LIST_TOOLS | success | elapsed_ms=784.77 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=784.77 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:34,983 | INFO | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 20:12:34,985 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:36,183 | INFO | MCP RESULT | tool=list_pull_requests | elapsed_ms=1200.67 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 20:12:36 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1200.67 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 20:12:41,003 | INFO | MCP LIST_TOOLS | starting
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 20:12:41,004 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:41,793 | INFO | MCP LIST_TOOLS | success | elapsed_ms=790.4 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=790.4 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:41,802 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get"
+}
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get"
+}
+2026-06-19 20:12:41,802 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:43,069 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=1267.24 | preview={"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"mergeable_state":"clean","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"additions":1566,"deletions":216,"changed_files":54,"commits":1,"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=1267.24 | preview={"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"mergeable_state":"clean","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"additions":1566,"deletions":216,"changed_files":54,"commits":1,"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}
+2026-06-19 20:12:43,073 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "files"
+}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "files"
+}
+2026-06-19 20:12:43,076 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:43,788 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=713.76 | preview=unknown method: files
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=713.76 | preview=unknown method: files
+2026-06-19 20:12:43,792 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get_files"
+}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get_files"
+}
+2026-06-19 20:12:43,794 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:45,719 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=1926.13 | preview=[{"filename":".gitignore","status":"modified","additions":5,"deletions":216,"changes":221,"patch":"@@ -1,218 +1,7 @@\n-# Byte-compiled / optimized / DLL files\n+.venv/\n __pycache__/\n-*.py[codz]\n-*$py.class\n-\n-# C extensions\n-*.so\n-\n-# Distribution / packaging\n-.Python\n-build/\n-develop-eggs/\n-dist/\n-downloads/\n-eggs/\n-.eggs/\n-lib/\n-lib64/\n-parts/\n-sdist/\n-var/\n-wheels/\n-share/python-wheels/\n-*.egg-info/\n-.installed.cfg\n-*.egg\n-MANIFEST\n-\n-# PyInstaller\n-#   Usually these files are written by a python script from a template\n-#   before PyInstaller builds the exe, so as to inject date/other infos into it.\n-*.manifest\n-*.spec\n-\n-# Installer logs\n-pip-log.txt\n-pip-delete-this-directory.txt\n-\n-# Unit test / coverage reports\n-htmlcov/\n-.tox/\n-.nox/\n-.coverage\n-.coverage.*\n-.cache\n-nosetests.xml\n-coverage.xml\n-*.cover\n-*.py.cover\n-.hypothesis/\n-.pytest_cache/\n-cover/\n-\n-# Translations\n-*.mo\n-*.pot\n-\n-# Django stuff:\n-*.log\n-local_settings.py\n-db.sqlite3\n-db.sqlite3-journal\n-\n-# Flask stuff:\n-instance/\n-.webassets-cache\n-\n-# Scrapy stuff:\n-.scrapy\n-\n-# Sphinx documentation\n-docs/_build/\n-\n-# PyBuilder\n-.pybuilder/\n-target/\n-\n-# Jupyter Notebook\n-.ipynb_checkpoints\n-\n-# IPython\n-profile_default/\n-ipython_config.py\n-\n-# pyenv\n-#   For a library or package, you might want to ignore these files since the code is\n-#   intended to run in multiple environments; otherwise, check them in:\n-# .python-version\n-\n-# pipenv\n-#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.\n-#   However, in case of collaboration, if having platform-specific dependencies or dependencies\n-#   having no cross-platform support, pipenv may install dependencies that don't work, or not\n-#   install all needed dependencies.\n-# Pipfile.lock\n-\n-# UV\n-#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.\n-#   This is especially recommended for binary packages to ensure reproducibility, and is more\n-#   commonly ignored for libraries.\n-# uv.lock\n-\n-# poetry\n-#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.\n-#   This is especially recommended for binary packages to ensure reproducibility, and is more\n-#   commonly ignored for libraries.\n-#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control\n-# poetry.lock\n-# poetry.toml\n-\n-# pdm\n-#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.\n-#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.\n-#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control\n-# pdm.lock\n-# pdm.toml\n-.pdm-python\n-.pdm-build/\n-\n-# pixi\n-#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.\n-# pixi.lock\n-#   Pixi creates a virtual envi
+2026-06-19 20:12:45 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=1926.13 | preview=[{"filename":".gitignore","status":"modified","additions":5,"deletions":216,"changes":221,"patch":"@@ -1,218 +1,7 @@\n-# Byte-compiled / optimized / DLL files\n+.venv/\n __pycache__/\n-*.py[codz]\n-*$py.class\n-\n-# C extensions\n-*.so\n-\n-# Distribution / packaging\n-.Python\n-build/\n-develop-eggs/\n-dist/\n-downloads/\n-eggs/\n-.eggs/\n-lib/\n-lib64/\n-parts/\n-sdist/\n-var/\n-wheels/\n-share/python-wheels/\n-*.egg-info/\n-.installed.cfg\n-*.egg\n-MANIFEST\n-\n-# PyInstaller\n-#   Usually these files are written by a python script from a template\n-#   before PyInstaller builds the exe, so as to inject date/other infos into it.\n-*.manifest\n-*.spec\n-\n-# Installer logs\n-pip-log.txt\n-pip-delete-this-directory.txt\n-\n-# Unit test / coverage reports\n-htmlcov/\n-.tox/\n-.nox/\n-.coverage\n-.coverage.*\n-.cache\n-nosetests.xml\n-coverage.xml\n-*.cover\n-*.py.cover\n-.hypothesis/\n-.pytest_cache/\n-cover/\n-\n-# Translations\n-*.mo\n-*.pot\n-\n-# Django stuff:\n-*.log\n-local_settings.py\n-db.sqlite3\n-db.sqlite3-journal\n-\n-# Flask stuff:\n-instance/\n-.webassets-cache\n-\n-# Scrapy stuff:\n-.scrapy\n-\n-# Sphinx documentation\n-docs/_build/\n-\n-# PyBuilder\n-.pybuilder/\n-target/\n-\n-# Jupyter Notebook\n-.ipynb_checkpoints\n-\n-# IPython\n-profile_default/\n-ipython_config.py\n-\n-# pyenv\n-#   For a library or package, you might want to ignore these files since the code is\n-#   intended to run in multiple environments; otherwise, check them in:\n-# .python-version\n-\n-# pipenv\n-#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.\n-#   However, in case of collaboration, if having platform-specific dependencies or dependencies\n-#   having no cross-platform support, pipenv may install dependencies that don't work, or not\n-#   install all needed dependencies.\n-# Pipfile.lock\n-\n-# UV\n-#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.\n-#   This is especially recommended for binary packages to ensure reproducibility, and is more\n-#   commonly ignored for libraries.\n-# uv.lock\n-\n-# poetry\n-#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.\n-#   This is especially recommended for binary packages to ensure reproducibility, and is more\n-#   commonly ignored for libraries.\n-#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control\n-# poetry.lock\n-# poetry.toml\n-\n-# pdm\n-#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.\n-#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.\n-#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control\n-# pdm.lock\n-# pdm.toml\n-.pdm-python\n-.pdm-build/\n-\n-# pixi\n-#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.\n-# pixi.lock\n-#   Pixi creates a virtual envi
+2026-06-19 20:12:45,727 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "commits"
+}
+2026-06-19 20:12:45 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "commits"
+}
+2026-06-19 20:12:45,727 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:45 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:46,526 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=798.96 | preview=unknown method: commits
+2026-06-19 20:12:46 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=798.96 | preview=unknown method: commits
+2026-06-19 20:12:46,530 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "comments"
+}
+2026-06-19 20:12:46 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "comments"
+}
+2026-06-19 20:12:46,532 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:46 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:47,338 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=808.2 | preview=unknown method: comments
+2026-06-19 20:12:47 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=808.2 | preview=unknown method: comments
+2026-06-19 20:12:47,343 | INFO | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "reviews"
+}
+2026-06-19 20:12:47 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "reviews"
+}
+2026-06-19 20:12:47,345 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:47 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:48,142 | INFO | MCP RESULT | tool=pull_request_read | elapsed_ms=798.57 | preview=unknown method: reviews
+2026-06-19 20:12:48 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=798.57 | preview=unknown method: reviews
+2026-06-19 20:12:48,170 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "/n-.cache/n-nosetests.xml/n-coverage.xml"
+}
+2026-06-19 20:12:48 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "/n-.cache/n-nosetests.xml/n-coverage.xml"
+}
+2026-06-19 20:12:48,170 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:48 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:50,364 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2189.26 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:50 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2189.26 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:50,367 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": ".py.cover/n-.hypothesis//n-.py"
+}
+2026-06-19 20:12:50 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": ".py.cover/n-.hypothesis//n-.py"
+}
+2026-06-19 20:12:50,369 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:50 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:52,519 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2152.26 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:52 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2152.26 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:52,522 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": ".log/n-local_settings.py/n-db.sqlite3/n-db.sql"
+}
+2026-06-19 20:12:52 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": ".log/n-local_settings.py/n-db.sqlite3/n-db.sql"
+}
+2026-06-19 20:12:52,524 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:52 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:54,803 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2281.72 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:54 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2281.72 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:54,806 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "PyBuilder/n-.py"
+}
+2026-06-19 20:12:54 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "PyBuilder/n-.py"
+}
+2026-06-19 20:12:54,809 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:54 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:57,188 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2382.36 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:57 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2382.36 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:57,192 | INFO | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "IPython/n-profile_default//n-ipython_config.py"
+}
+2026-06-19 20:12:57 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "IPython/n-profile_default//n-ipython_config.py"
+}
+2026-06-19 20:12:57,194 | INFO | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:57 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:59,279 | INFO | MCP RESULT | tool=get_file_contents | elapsed_ms=2086.56 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.

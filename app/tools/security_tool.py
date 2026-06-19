@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import logging
 import re
 from app.tools.base import ToolResult
+
+logger = logging.getLogger("tools")
 
 SECRET_PATTERNS = [
     ("AWS access key", re.compile(r"AKIA[0-9A-Z]{16}")),
@@ -19,10 +22,12 @@ RISKY_CODE_PATTERNS = [
 
 
 def scan_text(text: str) -> ToolResult:
+    logger.info("TOOLS | security.scan_text | chars=%s", len(text))
     findings = []
     for name, pattern in SECRET_PATTERNS + RISKY_CODE_PATTERNS:
         for match in pattern.finditer(text):
             findings.append({"rule": name, "match": match.group(0)[:120]})
+    logger.info("TOOLS | security.scan_text | findings=%s", len(findings))
     return ToolResult(
         "security.scan_text",
         {"findings": findings, "count": len(findings)},

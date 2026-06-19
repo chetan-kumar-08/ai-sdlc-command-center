@@ -1,0 +1,55 @@
+2026-06-19 19:32:03 | INFO | github_mcp_agent | AGENT | list_repositories | start | owner=chetan-kumar-08
+2026-06-19 19:32:05 | INFO | github_mcp_agent | AGENT | list_repositories | success | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2548.36
+2026-06-19 19:43:21 | INFO | github_mcp_agent | AGENT | list_repositories | start | owner=chetan-kumar-08
+2026-06-19 19:43:24 | INFO | github_mcp_agent | AGENT | list_repositories | success | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2393.17
+2026-06-19 19:44:00 | INFO | github_mcp_agent | AGENT | rag_qa | start | owner=chetan-kumar-08 | repo=sdlc-sample-project | branch=main | question_chars=48
+2026-06-19 19:44:01 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project Where
+2026-06-19 19:44:02 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project AuthService
+2026-06-19 19:44:03 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project AuthRest
+2026-06-19 19:44:05 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project TokenValidator
+2026-06-19 19:44:06 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project auth
+2026-06-19 19:44:07 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project authentication
+2026-06-19 19:44:08 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project login
+2026-06-19 19:44:10 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project token
+2026-06-19 19:44:11 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project jwt
+2026-06-19 19:44:12 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project security
+2026-06-19 19:44:14 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?
+2026-06-19 19:44:15 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/auth/AuthRest.java | branch=main
+2026-06-19 19:44:17 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/auth/AuthService.java | branch=main
+2026-06-19 19:44:19 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/auth/TokenValidator.java | branch=main
+2026-06-19 19:44:24 | INFO | github_mcp_agent | AGENT | rag_qa | success | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | file_contexts=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=23828.85
+2026-06-19 19:47:03 | INFO | github_mcp_agent | AGENT | rag_qa | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | branch=main | question_chars=58
+2026-06-19 19:47:04 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | query=repo:chetan-kumar-08/ai-sdlc-command-center How github mcp server is handled and used in this project?
+2026-06-19 19:47:14 | INFO | github_mcp_agent | AGENT | rag_qa | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | sources=0 | file_contexts=0 | tools=['search_code'] | elapsed_ms=10365.78
+2026-06-19 19:49:28 | INFO | github_mcp_agent | AGENT | rag_qa | start | owner=chetan-kumar-08 | repo=sdlc-sample-project | branch=developer | question_chars=48
+2026-06-19 19:49:29 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project PaymentService
+2026-06-19 19:49:30 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project PaymentGateway
+2026-06-19 19:49:32 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project payment
+2026-06-19 19:49:33 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project How payment is handled and used in this project?
+2026-06-19 19:49:34 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/payment/PaymentGateway.java | branch=developer
+2026-06-19 19:49:36 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/payment/PaymentResult.java | branch=developer
+2026-06-19 19:49:38 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/payment/PaymentService.java | branch=developer
+2026-06-19 19:49:47 | INFO | github_mcp_agent | AGENT | rag_qa | success | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | file_contexts=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=18867.53
+2026-06-19 19:51:33 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:51:36 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | no_prs | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | elapsed_ms=3346.01
+2026-06-19 19:52:12 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:52:14 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2079.45
+2026-06-19 19:52:21 | INFO | github_mcp_agent | AGENT | pr_review | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:52:22 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pull_number': 1, 'method': 'get'}
+2026-06-19 19:52:26 | INFO | github_mcp_agent | AGENT | pr_review | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=4860.78
+2026-06-19 19:57:17 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:57:19 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2119.15
+2026-06-19 19:57:23 | INFO | github_mcp_agent | AGENT | pr_review | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:57:24 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'get'}
+2026-06-19 19:57:40 | INFO | github_mcp_agent | AGENT | pr_review | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=16416.51
+2026-06-19 20:12:25 | INFO | github_mcp_agent | AGENT | list_repositories | start | owner=chetan-kumar-08
+2026-06-19 20:12:27 | INFO | github_mcp_agent | AGENT | list_repositories | success | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2039.7
+2026-06-19 20:12:34 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 20:12:36 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=1997.21
+2026-06-19 20:12:41 | INFO | github_mcp_agent | AGENT | pr_review | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 20:12:41 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=get | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'get'}
+2026-06-19 20:12:43 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=files | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'files'}
+2026-06-19 20:12:43 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=get_files | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'get_files'}
+2026-06-19 20:12:45 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=commits | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'commits'}
+2026-06-19 20:12:46 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=comments | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'comments'}
+2026-06-19 20:12:47 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=reviews | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'reviews'}

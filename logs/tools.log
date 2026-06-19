@@ -1,0 +1,98 @@
+2026-06-19 19:32:07 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:32:07 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:32:07 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:32:07 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:32:07 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:43:24 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:43:24 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:43:24 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:43:24 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:43:24 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:43:31 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:43:31 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:43:31 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:43:31 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:43:31 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:44:00 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:44:00 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:44:00 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:44:00 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:44:00 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:44:24 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:44:24 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:44:24 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:44:24 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:44:24 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:46:30 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:46:30 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:46:30 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:46:30 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:46:30 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:47:03 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:47:03 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:47:03 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:47:03 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:47:03 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:47:14 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:47:14 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:47:14 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:47:14 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:47:14 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:48:32 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:48:32 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:48:32 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:48:32 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:48:32 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:48:34 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:48:34 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:48:34 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:48:34 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:48:34 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:49:28 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:49:28 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:49:28 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:49:28 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:49:28 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:49:47 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:49:47 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:49:47 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:49:47 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:49:47 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:51:36 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:51:36 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:51:36 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:51:36 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:51:36 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:52:14 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:52:14 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:52:14 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:52:14 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:52:14 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:52:23 | INFO | tools | TOOLS | security.scan_text | chars=38
+2026-06-19 19:52:26 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:52:26 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:52:26 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:52:26 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:52:26 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:56:56 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:56:56 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:56:56 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:56:56 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:56:56 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:57:16 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:57:16 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:57:16 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:57:16 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:57:16 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:57:19 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:57:19 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:57:19 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:57:19 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:57:19 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:57:26 | INFO | tools | TOOLS | security.scan_text | chars=757
+2026-06-19 19:57:40 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:57:40 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:57:40 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:57:40 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:57:40 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 20:12:59 | INFO | tools | TOOLS | security.scan_text | chars=11146

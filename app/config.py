@@ -1,25 +1,29 @@
 from functools import lru_cache
 from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Central application settings.
-
-    Values can be overridden through environment variables or a local .env file.
-    """
-
-    app_name: str = "Local AI SDLC Command Center"
-    ollama_host: str = "http://127.0.0.1:11434"
-    ollama_model: str = "llama3.1:8b"
-    embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
-    chroma_path: str = ".chroma"
-    collection_name: str = "sdlc_codebase"
-    max_context_chunks: int = 6
-    max_input_chars: int = 12000
     root_dir: Path = Path(__file__).resolve().parents[1]
 
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+    app_name: str = "AI SDLC Command Center"
+    default_github_owner: str = "chetan-kumar-08"
+
+    ollama_host: str = "http://127.0.0.1:11434"
+    ollama_model: str = "llama3.1:8b"
+
+    max_input_chars: int = 12000
+
+    github_personal_access_token: str = ""
+    github_mcp_docker_image: str = "ghcr.io/github/github-mcp-server"
+    github_mcp_toolsets: str = "repos,pull_requests,issues,actions,code_security"
+
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
 
 
 @lru_cache
