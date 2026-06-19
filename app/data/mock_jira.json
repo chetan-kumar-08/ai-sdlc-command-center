@@ -1,0 +1,41 @@
+[
+  {
+    "id": "PROJ-101",
+    "title": "Add payment retry logic",
+    "description": "As a customer, I want payment retry logic so temporary gateway failures do not immediately fail the order.",
+    "status": "In Progress",
+    "priority": "High",
+    "story_points": 8,
+    "blocked": true,
+    "defects": 2,
+    "days_open": 12,
+    "has_tests": false,
+    "module": "payment"
+  },
+  {
+    "id": "PROJ-102",
+    "title": "Improve user authentication error handling",
+    "description": "Return consistent 401/403 responses and avoid leaking internal auth details.",
+    "status": "Code Review",
+    "priority": "High",
+    "story_points": 5,
+    "blocked": false,
+    "defects": 1,
+    "days_open": 6,
+    "has_tests": true,
+    "module": "auth"
+  },
+  {
+    "id": "PROJ-103",
+    "title": "Add order history API pagination",
+    "description": "Support page size and cursor-based pagination for order history API.",
+    "status": "To Do",
+    "priority": "Medium",
+    "story_points": 3,
+    "blocked": false,
+    "defects": 0,
+    "days_open": 3,
+    "has_tests": false,
+    "module": "orders"
+  }
+]

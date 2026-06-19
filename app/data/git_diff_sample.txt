@@ -1,0 +1,16 @@
+diff --git a/src/main/java/com/demo/payment/PaymentService.java b/src/main/java/com/demo/payment/PaymentService.java
+index 1111111..2222222 100644
+--- a/src/main/java/com/demo/payment/PaymentService.java
++++ b/src/main/java/com/demo/payment/PaymentService.java
+@@ -1,8 +1,15 @@
+ public class PaymentService {
++    private String password = "admin123";
++
+     public PaymentResult charge(String userId, int amount) {
+-        return gateway.charge(userId, amount);
++        if (amount > 0) {
++            return gateway.charge(userId, amount);
++        }
++        return null;
+     }
+ }
