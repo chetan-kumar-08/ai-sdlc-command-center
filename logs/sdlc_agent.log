@@ -1,0 +1,76 @@
+2026-06-19 19:32:07 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:32:07 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:32:18 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=11811.75
+2026-06-19 19:32:18 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=11814.64
+2026-06-19 19:43:24 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:43:24 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:43:31 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:43:31 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:43:34 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=10856.53
+2026-06-19 19:43:34 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=10859.41
+2026-06-19 19:43:42 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=11046.29
+2026-06-19 19:43:42 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=11049.09
+2026-06-19 19:44:00 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:44:00 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:44:10 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9660.82
+2026-06-19 19:44:10 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9663.78
+2026-06-19 19:44:24 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:44:24 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:44:34 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9595.73
+2026-06-19 19:44:34 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9598.61
+2026-06-19 19:46:30 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:46:30 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:46:38 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=7700.87
+2026-06-19 19:46:38 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=7703.73
+2026-06-19 19:47:03 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:47:03 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:47:11 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=7809.69
+2026-06-19 19:47:11 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=7812.64
+2026-06-19 19:47:14 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:47:14 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:47:23 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9444.1
+2026-06-19 19:47:23 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9446.87
+2026-06-19 19:48:32 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:48:32 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:48:34 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:48:34 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:48:41 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8425.54
+2026-06-19 19:48:41 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8428.65
+2026-06-19 19:48:51 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=16254.84
+2026-06-19 19:48:51 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=16257.87
+2026-06-19 19:49:28 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:49:28 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:49:37 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8924.65
+2026-06-19 19:49:37 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8927.62
+2026-06-19 19:49:47 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:49:47 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:49:56 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9014.19
+2026-06-19 19:49:56 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9017.11
+2026-06-19 19:51:36 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:51:36 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:51:44 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=7650.46
+2026-06-19 19:51:44 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=7653.18
+2026-06-19 19:52:14 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:52:14 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:52:22 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8087.53
+2026-06-19 19:52:22 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8090.17
+2026-06-19 19:52:26 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:52:26 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:52:35 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8948.0
+2026-06-19 19:52:35 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8951.06
+2026-06-19 19:56:56 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:56:56 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:04 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8558.27
+2026-06-19 19:57:04 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8561.51
+2026-06-19 19:57:16 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:57:16 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:19 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:57:19 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:24 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8580.9
+2026-06-19 19:57:24 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8584.66
+2026-06-19 19:57:32 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=12564.68
+2026-06-19 19:57:32 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=12567.53
+2026-06-19 19:57:40 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:57:40 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:50 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=10311.38
+2026-06-19 19:57:50 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=10314.36

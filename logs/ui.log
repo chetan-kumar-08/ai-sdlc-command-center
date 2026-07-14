@@ -1,0 +1,397 @@
+2026-06-19 19:32:03 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 19:32:03 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 19:32:05 | INFO | ui | UI GET SUCCESS | path=/mcp/github/repos | status=200 | elapsed_ms=2589.04
+2026-06-19 19:32:05 | INFO | ui | UI | load_repos | owner=chetan-kumar-08 | repo_count=2
+2026-06-19 19:32:05 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:32:11 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:32:13 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'sdlc-sample-project', 'branch': 'main', 'question': '<chars=32>'}
+2026-06-19 19:35:05 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=180008.72 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+2026-06-19 19:35:11 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=180008.14 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+2026-06-19 19:36:13 | ERROR | ui | UI POST ERROR | path=/mcp/github/rag-qa | elapsed_ms=240011.39 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=240)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=240)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 52, in post
+    response = requests.post(f"{API_BASE}{path}", json=payload, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=240)
+2026-06-19 19:36:14 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:39:14 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=180014.19 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+2026-06-19 19:39:35 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 19:39:35 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 19:41:59 | ERROR | ui | UI GET ERROR | path=/mcp/github/repos | elapsed_ms=143938.74 | error=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-19 19:42:00 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:42:02 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=2047.08 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /release (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 500, in request
+    self.endheaders()
+  File "D:\XTTS\python310\lib\http\client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\XTTS\python310\lib\http\client.py", line 1038, in _send_output
+    self.send(msg)
+  File "D:\XTTS\python310\lib\http\client.py", line 976, in send
+    self.connect()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 331, in connect
+    self.sock = self._new_conn()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 219, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /release (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /release (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-06-19 19:43:21 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 19:43:21 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 19:43:24 | INFO | ui | UI GET SUCCESS | path=/mcp/github/repos | status=200 | elapsed_ms=2431.11
+2026-06-19 19:43:24 | INFO | ui | UI | load_repos | owner=chetan-kumar-08 | repo_count=2
+2026-06-19 19:43:24 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:43:31 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:43:34 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=10876.63
+2026-06-19 19:43:42 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=11066.83
+2026-06-19 19:44:00 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:44:00 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'sdlc-sample-project', 'branch': 'main', 'question': '<chars=48>'}
+2026-06-19 19:44:10 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9681.93
+2026-06-19 19:44:24 | INFO | ui | UI POST SUCCESS | path=/mcp/github/rag-qa | status=200 | elapsed_ms=23848.86
+2026-06-19 19:44:24 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:44:34 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9616.95
+2026-06-19 19:46:30 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:46:38 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=7722.72
+2026-06-19 19:47:03 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:47:03 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'branch': 'main', 'question': '<chars=58>'}
+2026-06-19 19:47:11 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=7830.77
+2026-06-19 19:47:14 | INFO | ui | UI POST SUCCESS | path=/mcp/github/rag-qa | status=200 | elapsed_ms=10402.54
+2026-06-19 19:47:14 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:47:23 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9464.39
+2026-06-19 19:48:32 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:48:34 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:48:41 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8446.21
+2026-06-19 19:48:51 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=16275.27
+2026-06-19 19:49:28 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:49:28 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'sdlc-sample-project', 'branch': 'developer', 'question': '<chars=48>'}
+2026-06-19 19:49:37 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8944.52
+2026-06-19 19:49:47 | INFO | ui | UI POST SUCCESS | path=/mcp/github/rag-qa | status=200 | elapsed_ms=18886.84
+2026-06-19 19:49:47 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:49:56 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9034.11
+2026-06-19 19:51:33 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 19:51:36 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=3396.08
+2026-06-19 19:51:36 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:51:44 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=7670.37
+2026-06-19 19:52:12 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 19:52:14 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=2097.26
+2026-06-19 19:52:14 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:52:21 | INFO | ui | UI POST | path=/mcp/github/pr-review | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pr_number': 1}
+2026-06-19 19:52:22 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8107.36
+2026-06-19 19:52:26 | INFO | ui | UI POST SUCCESS | path=/mcp/github/pr-review | status=200 | elapsed_ms=4879.19
+2026-06-19 19:52:26 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:52:35 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8968.65
+2026-06-19 19:56:56 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:04 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8612.33
+2026-06-19 19:57:16 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:17 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 19:57:19 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=2142.8
+2026-06-19 19:57:19 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:23 | INFO | ui | UI POST | path=/mcp/github/pr-review | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pr_number': 1}
+2026-06-19 19:57:24 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8604.95
+2026-06-19 19:57:32 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=12585.95
+2026-06-19 19:57:40 | INFO | ui | UI POST SUCCESS | path=/mcp/github/pr-review | status=200 | elapsed_ms=16436.62
+2026-06-19 19:57:40 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:50 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=10352.97
+2026-06-19 20:12:25 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 20:12:25 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 20:12:27 | INFO | ui | UI GET SUCCESS | path=/mcp/github/repos | status=200 | elapsed_ms=2077.1
+2026-06-19 20:12:27 | INFO | ui | UI | load_repos | owner=chetan-kumar-08 | repo_count=2
+2026-06-19 20:12:34 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 20:12:36 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=2015.83
+2026-06-19 20:12:40 | INFO | ui | UI POST | path=/mcp/github/pr-review | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pr_number': 1}

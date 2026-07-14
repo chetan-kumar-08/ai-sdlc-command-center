@@ -1,0 +1,1091 @@
+2026-06-19 19:27:09 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:27:39 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:28:00 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:28:20 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:32:03 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 19:32:03 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 19:32:03 | INFO | api | API CALL | GET /mcp/github/repos | owner=chetan-kumar-08
+2026-06-19 19:32:03 | INFO | github_mcp_agent | AGENT | list_repositories | start | owner=chetan-kumar-08
+2026-06-19 19:32:03 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:32:03 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:32:04 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=1052.85 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:32:04 | INFO | github_mcp_calls | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 19:32:04 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:32:05 | INFO | github_mcp_calls | MCP RESULT | tool=search_repositories | elapsed_ms=1481.68 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 19:32:05 | INFO | github_mcp_agent | AGENT | list_repositories | success | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2548.36
+2026-06-19 19:32:05 | INFO | api | API SUCCESS | GET /mcp/github/repos | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2561.46
+2026-06-19 19:32:05 | INFO | ui | UI GET SUCCESS | path=/mcp/github/repos | status=200 | elapsed_ms=2589.04
+2026-06-19 19:32:05 | INFO | ui | UI | load_repos | owner=chetan-kumar-08 | repo_count=2
+2026-06-19 19:32:05 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:32:07 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:32:07 | INFO | api | API CALL | GET /release
+2026-06-19 19:32:07 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:32:07 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:32:07 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:32:07 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:32:07 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:32:07 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:32:07 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:32:07 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:32:11 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:32:13 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'sdlc-sample-project', 'branch': 'main', 'question': '<chars=32>'}
+2026-06-19 19:32:18 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:32:18 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=1982 | elapsed_ms=11792.0
+2026-06-19 19:32:18 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=11811.75
+2026-06-19 19:32:18 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=11814.64
+2026-06-19 19:32:18 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=11826.08
+2026-06-19 19:35:05 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=180008.72 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+2026-06-19 19:35:11 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=180008.14 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+2026-06-19 19:36:13 | ERROR | ui | UI POST ERROR | path=/mcp/github/rag-qa | elapsed_ms=240011.39 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=240)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=240)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 52, in post
+    response = requests.post(f"{API_BASE}{path}", json=payload, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=240)
+2026-06-19 19:36:14 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:39:14 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=180014.19 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)
+2026-06-19 19:39:35 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 19:39:35 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 19:41:59 | ERROR | ui | UI GET ERROR | path=/mcp/github/repos | elapsed_ms=143938.74 | error=('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "D:\XTTS\python310\lib\http\client.py", line 1375, in getresponse
+    response.begin()
+  File "D:\XTTS\python310\lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "D:\XTTS\python310\lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+  File "D:\XTTS\python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-19 19:42:00 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:42:02 | ERROR | ui | UI GET ERROR | path=/release | elapsed_ms=2047.08 | error=HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /release (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 500, in request
+    self.endheaders()
+  File "D:\XTTS\python310\lib\http\client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\XTTS\python310\lib\http\client.py", line 1038, in _send_output
+    self.send(msg)
+  File "D:\XTTS\python310\lib\http\client.py", line 976, in send
+    self.connect()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 331, in connect
+    self.sock = self._new_conn()
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connection.py", line 219, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\urllib3\util\retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /release (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI\ai-sdlc-command-center\ui\streamlit_app.py", line 34, in get
+    response = requests.get(f"{API_BASE}{path}", params=params, timeout=timeout)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\AI\ai-sdlc-command-center\.venv\lib\site-packages\requests\adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /release (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-06-19 19:42:39 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:43:21 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 19:43:21 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 19:43:21 | INFO | api | API CALL | GET /mcp/github/repos | owner=chetan-kumar-08
+2026-06-19 19:43:21 | INFO | github_mcp_agent | AGENT | list_repositories | start | owner=chetan-kumar-08
+2026-06-19 19:43:21 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:43:21 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:43:22 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=1059.0 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:43:22 | INFO | github_mcp_calls | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 19:43:22 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:43:24 | INFO | github_mcp_calls | MCP RESULT | tool=search_repositories | elapsed_ms=1320.92 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 19:43:24 | INFO | github_mcp_agent | AGENT | list_repositories | success | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2393.17
+2026-06-19 19:43:24 | INFO | api | API SUCCESS | GET /mcp/github/repos | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2404.91
+2026-06-19 19:43:24 | INFO | ui | UI GET SUCCESS | path=/mcp/github/repos | status=200 | elapsed_ms=2431.11
+2026-06-19 19:43:24 | INFO | ui | UI | load_repos | owner=chetan-kumar-08 | repo_count=2
+2026-06-19 19:43:24 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:43:24 | INFO | api | API CALL | GET /release
+2026-06-19 19:43:24 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:43:24 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:43:24 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:43:24 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:43:24 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:43:24 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:43:24 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:43:24 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:43:31 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:43:31 | INFO | api | API CALL | GET /release
+2026-06-19 19:43:31 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:43:31 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:43:31 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:43:31 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:43:31 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:43:31 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:43:31 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:43:31 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:43:34 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:43:34 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=1994 | elapsed_ms=10846.82
+2026-06-19 19:43:34 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=10856.53
+2026-06-19 19:43:34 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=10859.41
+2026-06-19 19:43:34 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=10870.54
+2026-06-19 19:43:34 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=10876.63
+2026-06-19 19:43:42 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:43:42 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2298 | elapsed_ms=11035.59
+2026-06-19 19:43:42 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=11046.29
+2026-06-19 19:43:42 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=11049.09
+2026-06-19 19:43:42 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=11060.37
+2026-06-19 19:43:42 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=11066.83
+2026-06-19 19:44:00 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:44:00 | INFO | api | API CALL | GET /release
+2026-06-19 19:44:00 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:44:00 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:44:00 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:44:00 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:44:00 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:44:00 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:44:00 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:44:00 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:44:00 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'sdlc-sample-project', 'branch': 'main', 'question': '<chars=48>'}
+2026-06-19 19:44:00 | INFO | api | API CALL | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | question_chars=48
+2026-06-19 19:44:00 | INFO | github_mcp_agent | AGENT | rag_qa | start | owner=chetan-kumar-08 | repo=sdlc-sample-project | branch=main | question_chars=48
+2026-06-19 19:44:00 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:44:00 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:01 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=827.62 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:44:01 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project Where
+2026-06-19 19:44:01 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project Where"
+}
+2026-06-19 19:44:01 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:02 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1309.31 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:02 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project AuthService
+2026-06-19 19:44:02 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project AuthService"
+}
+2026-06-19 19:44:02 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:03 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1185.01 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:03 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project AuthRest
+2026-06-19 19:44:03 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project AuthRest"
+}
+2026-06-19 19:44:03 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:05 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1151.57 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:05 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project TokenValidator
+2026-06-19 19:44:05 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project TokenValidator"
+}
+2026-06-19 19:44:05 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:06 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1174.96 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:06 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project auth
+2026-06-19 19:44:06 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project auth"
+}
+2026-06-19 19:44:06 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:07 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1195.53 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:07 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project authentication
+2026-06-19 19:44:07 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project authentication"
+}
+2026-06-19 19:44:07 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:08 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1379.87 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:08 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project login
+2026-06-19 19:44:08 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project login"
+}
+2026-06-19 19:44:08 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:10 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:44:10 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2647 | elapsed_ms=9651.5
+2026-06-19 19:44:10 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9660.82
+2026-06-19 19:44:10 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9663.78
+2026-06-19 19:44:10 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9674.98
+2026-06-19 19:44:10 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9681.93
+2026-06-19 19:44:10 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1406.43 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:10 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project token
+2026-06-19 19:44:10 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project token"
+}
+2026-06-19 19:44:10 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:11 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1193.7 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:11 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project jwt
+2026-06-19 19:44:11 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project jwt"
+}
+2026-06-19 19:44:11 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:12 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1472.61 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:44:12 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project security
+2026-06-19 19:44:12 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project security"
+}
+2026-06-19 19:44:12 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:14 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1080.14 | preview=failed to search code with query 'repo:chetan-kumar-08/sdlc-sample-project security': GitHub API rate limit exceeded. Retry after 48s.
+2026-06-19 19:44:14 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?
+2026-06-19 19:44:14 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?"
+}
+2026-06-19 19:44:14 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:15 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1013.99 | preview=failed to search code with query 'repo:chetan-kumar-08/sdlc-sample-project Where is authentication handled in this project?': GitHub API rate limit exceeded. Retry after 47s.
+2026-06-19 19:44:15 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/auth/AuthRest.java | branch=main
+2026-06-19 19:44:15 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/AuthRest.java",
+  "branch": "main"
+}
+2026-06-19 19:44:15 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:17 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2281.67 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 19:44:17 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/auth/AuthService.java | branch=main
+2026-06-19 19:44:17 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/AuthService.java",
+  "branch": "main"
+}
+2026-06-19 19:44:17 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:19 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=1969.72 | preview=successfully downloaded text file (SHA: a5127b60b521873d7870f97b7177abe1dc70feca)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/auth/AuthService.java\n\npackage com.demo.auth;\n\npublic class AuthService {\n    private final TokenValidator tokenValidator;\n\n    public AuthService(TokenValidator tokenValidator) {\n        this.tokenValidator = tokenValidator;\n    }\n\n    public AuthResult authenticate(String bearerToken) {\n        if (bearerToken == null || bearerToken.isBlank()) {\n            return AuthResult.unauthorized("Missing bearer token");\n        }\n\n        boolean valid = tokenValidator.validate(bearerToken);\n        if (!valid) {\n            return AuthResult.unauthorized("Invalid token");\n        }\n\n        return AuthResult.success();\n    }\n}
+2026-06-19 19:44:19 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/auth/TokenValidator.java | branch=main
+2026-06-19 19:44:19 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/auth/TokenValidator.java",
+  "branch": "main"
+}
+2026-06-19 19:44:19 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:44:21 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2241.99 | preview=successfully downloaded text file (SHA: ab12d8d8cd1f8d32fc10e1a374f24a6dedb55131)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/auth/TokenValidator.java\n\npackage com.demo.auth;\n\npublic interface TokenValidator {\n    boolean validate(String token);\n}
+2026-06-19 19:44:21 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=2178 | system_chars=282 | max_tokens=1600
+2026-06-19 19:44:24 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:44:24 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=579 | elapsed_ms=2864.31
+2026-06-19 19:44:24 | INFO | github_mcp_agent | AGENT | rag_qa | success | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | file_contexts=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=23828.85
+2026-06-19 19:44:24 | INFO | api | API SUCCESS | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=23839.33
+2026-06-19 19:44:24 | INFO | ui | UI POST SUCCESS | path=/mcp/github/rag-qa | status=200 | elapsed_ms=23848.86
+2026-06-19 19:44:24 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:44:24 | INFO | api | API CALL | GET /release
+2026-06-19 19:44:24 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:44:24 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:44:24 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:44:24 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:44:24 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:44:24 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:44:24 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:44:24 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:44:34 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:44:34 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2554 | elapsed_ms=9585.67
+2026-06-19 19:44:34 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9595.73
+2026-06-19 19:44:34 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9598.61
+2026-06-19 19:44:34 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9609.67
+2026-06-19 19:44:34 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9616.95
+2026-06-19 19:46:30 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:46:30 | INFO | api | API CALL | GET /release
+2026-06-19 19:46:30 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:46:30 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:46:30 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:46:30 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:46:30 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:46:30 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:46:30 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:46:30 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:46:38 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:46:38 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2095 | elapsed_ms=7691.77
+2026-06-19 19:46:38 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=7700.87
+2026-06-19 19:46:38 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=7703.73
+2026-06-19 19:46:38 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=7716.2
+2026-06-19 19:46:38 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=7722.72
+2026-06-19 19:47:03 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:47:03 | INFO | api | API CALL | GET /release
+2026-06-19 19:47:03 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:47:03 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:47:03 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:47:03 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:47:03 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:47:03 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:47:03 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:47:03 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:47:03 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'branch': 'main', 'question': '<chars=58>'}
+2026-06-19 19:47:03 | INFO | api | API CALL | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | question_chars=58
+2026-06-19 19:47:03 | INFO | github_mcp_agent | AGENT | rag_qa | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | branch=main | question_chars=58
+2026-06-19 19:47:03 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:47:03 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:47:04 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=832.03 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:47:04 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | query=repo:chetan-kumar-08/ai-sdlc-command-center How github mcp server is handled and used in this project?
+2026-06-19 19:47:04 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/ai-sdlc-command-center How github mcp server is handled and used in this project?"
+}
+2026-06-19 19:47:04 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:47:05 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1203.57 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:47:05 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=291 | system_chars=282 | max_tokens=1600
+2026-06-19 19:47:11 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:47:11 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=1939 | elapsed_ms=7799.8
+2026-06-19 19:47:11 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=7809.69
+2026-06-19 19:47:11 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=7812.64
+2026-06-19 19:47:11 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=7823.66
+2026-06-19 19:47:11 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=7830.77
+2026-06-19 19:47:14 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:47:14 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=706 | elapsed_ms=8315.47
+2026-06-19 19:47:14 | INFO | github_mcp_agent | AGENT | rag_qa | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | sources=0 | file_contexts=0 | tools=['search_code'] | elapsed_ms=10365.78
+2026-06-19 19:47:14 | INFO | api | API SUCCESS | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | sources=0 | tools=['search_code'] | elapsed_ms=10377.33
+2026-06-19 19:47:14 | INFO | ui | UI POST SUCCESS | path=/mcp/github/rag-qa | status=200 | elapsed_ms=10402.54
+2026-06-19 19:47:14 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:47:14 | INFO | api | API CALL | GET /release
+2026-06-19 19:47:14 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:47:14 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:47:14 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:47:14 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:47:14 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:47:14 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:47:14 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:47:14 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:47:23 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:47:23 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2717 | elapsed_ms=9434.82
+2026-06-19 19:47:23 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9444.1
+2026-06-19 19:47:23 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9446.87
+2026-06-19 19:47:23 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9457.59
+2026-06-19 19:47:23 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9464.39
+2026-06-19 19:48:32 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:48:32 | INFO | api | API CALL | GET /release
+2026-06-19 19:48:32 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:48:32 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:48:32 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:48:32 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:48:32 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:48:32 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:48:32 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:48:32 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:48:34 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:48:34 | INFO | api | API CALL | GET /release
+2026-06-19 19:48:34 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:48:34 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:48:34 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:48:34 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:48:34 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:48:34 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:48:34 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:48:34 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:48:41 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:48:41 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2202 | elapsed_ms=8414.12
+2026-06-19 19:48:41 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8425.54
+2026-06-19 19:48:41 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8428.65
+2026-06-19 19:48:41 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8440.07
+2026-06-19 19:48:41 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8446.21
+2026-06-19 19:48:51 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:48:51 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2417 | elapsed_ms=16245.77
+2026-06-19 19:48:51 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=16254.84
+2026-06-19 19:48:51 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=16257.87
+2026-06-19 19:48:51 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=16268.95
+2026-06-19 19:48:51 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=16275.27
+2026-06-19 19:49:28 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:49:28 | INFO | api | API CALL | GET /release
+2026-06-19 19:49:28 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:49:28 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:49:28 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:49:28 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:49:28 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:49:28 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:49:28 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:49:28 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:49:28 | INFO | ui | UI POST | path=/mcp/github/rag-qa | payload={'owner': 'chetan-kumar-08', 'repo': 'sdlc-sample-project', 'branch': 'developer', 'question': '<chars=48>'}
+2026-06-19 19:49:28 | INFO | api | API CALL | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | question_chars=48
+2026-06-19 19:49:28 | INFO | github_mcp_agent | AGENT | rag_qa | start | owner=chetan-kumar-08 | repo=sdlc-sample-project | branch=developer | question_chars=48
+2026-06-19 19:49:28 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:49:28 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:29 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=841.64 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:49:29 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project PaymentService
+2026-06-19 19:49:29 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project PaymentService"
+}
+2026-06-19 19:49:29 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:30 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1392.26 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:30 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project PaymentGateway
+2026-06-19 19:49:30 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project PaymentGateway"
+}
+2026-06-19 19:49:30 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:32 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1163.17 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:32 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project payment
+2026-06-19 19:49:32 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project payment"
+}
+2026-06-19 19:49:32 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:33 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1134.93 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:33 | INFO | github_mcp_agent | AGENT | rag_qa | search | owner=chetan-kumar-08 | repo=sdlc-sample-project | query=repo:chetan-kumar-08/sdlc-sample-project How payment is handled and used in this project?
+2026-06-19 19:49:33 | INFO | github_mcp_calls | MCP CALL | tool=search_code | args={
+  "query": "repo:chetan-kumar-08/sdlc-sample-project How payment is handled and used in this project?"
+}
+2026-06-19 19:49:33 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:34 | INFO | github_mcp_calls | MCP RESULT | tool=search_code | elapsed_ms=1157.2 | preview={"total_count":0,"incomplete_results":false,"items":[]}
+2026-06-19 19:49:34 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/payment/PaymentGateway.java | branch=developer
+2026-06-19 19:49:34 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentGateway.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:36 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2289.06 | preview=successfully downloaded text file (SHA: c83fd00138a2d8c1af2b8fa73ba6b8355e580be8)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentGateway.java\n\npackage com.demo.payment;\n\npublic interface PaymentGateway {\n    PaymentResult charge(String userId, int amount);\n}
+2026-06-19 19:49:36 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/payment/PaymentResult.java | branch=developer
+2026-06-19 19:49:36 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentResult.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:36 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:37 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:49:37 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2458 | elapsed_ms=8915.06
+2026-06-19 19:49:37 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8924.65
+2026-06-19 19:49:37 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8927.62
+2026-06-19 19:49:37 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8938.52
+2026-06-19 19:49:37 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8944.52
+2026-06-19 19:49:38 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=1862.25 | preview=successfully downloaded text file (SHA: 256e445597af26369e9d68b426bc227edafc4973)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentResult.java\n\npackage com.demo.payment;\n\npublic class PaymentResult {\n    private final boolean success;\n    private final String message;\n\n    private PaymentResult(boolean success, String message) {\n        this.success = success;\n        this.message = message;\n    }\n\n    public static PaymentResult success() {\n        return new PaymentResult(true, "Payment successful");\n    }\n\n    public static PaymentResult failed(String message) {\n        return new PaymentResult(false, message);\n    }\n\n    public boolean isSuccess() {\n        return success;\n    }\n\n    public String getMessage() {\n        return message;\n    }\n}
+2026-06-19 19:49:38 | INFO | github_mcp_agent | AGENT | rag_qa | read_file | owner=chetan-kumar-08 | repo=sdlc-sample-project | path=src/main/java/com/demo/payment/PaymentService.java | branch=developer
+2026-06-19 19:49:38 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "sdlc-sample-project",
+  "path": "src/main/java/com/demo/payment/PaymentService.java",
+  "branch": "developer"
+}
+2026-06-19 19:49:38 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:49:40 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=1844.94 | preview=successfully downloaded text file (SHA: 182b6f23f1ae78bb122078a35063af48fb983e53)\n\nRESOURCE: repo://chetan-kumar-08/sdlc-sample-project/sha/f3f1dadaf5382ee29473bdbe1af394effa2bd870/contents/src/main/java/com/demo/payment/PaymentService.java\n\npackage com.demo.payment;\n\npublic class PaymentService {\n    private final PaymentGateway gateway;\n\n    public PaymentService(PaymentGateway gateway) {\n        this.gateway = gateway;\n    }\n\n    public PaymentResult charge(String userId, int amount) {\n        if (userId == null || userId.isBlank()) {\n            return PaymentResult.failed("Missing user id");\n        }\n        if (amount <= 0) {\n            return PaymentResult.failed("Amount must be positive");\n        }\n        return gateway.charge(userId, amount);\n    }\n}
+2026-06-19 19:49:40 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=2408 | system_chars=282 | max_tokens=1600
+2026-06-19 19:49:47 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:49:47 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=1851 | elapsed_ms=7138.45
+2026-06-19 19:49:47 | INFO | github_mcp_agent | AGENT | rag_qa | success | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | file_contexts=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=18867.53
+2026-06-19 19:49:47 | INFO | api | API SUCCESS | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=18879.49
+2026-06-19 19:49:47 | INFO | ui | UI POST SUCCESS | path=/mcp/github/rag-qa | status=200 | elapsed_ms=18886.84
+2026-06-19 19:49:47 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:49:47 | INFO | api | API CALL | GET /release
+2026-06-19 19:49:47 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:49:47 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:49:47 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:49:47 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:49:47 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:49:47 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:49:47 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:49:47 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:49:56 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:49:56 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2388 | elapsed_ms=9005.26
+2026-06-19 19:49:56 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=9014.19
+2026-06-19 19:49:56 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=9017.11
+2026-06-19 19:49:56 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9027.55
+2026-06-19 19:49:56 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=9034.11
+2026-06-19 19:51:33 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 19:51:33 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:51:33 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:51:33 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:51:33 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:34 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=814.05 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:51:34 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:51:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:35 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1171.45 | preview=[]
+2026-06-19 19:51:35 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center"
+}
+2026-06-19 19:51:35 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:51:36 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1082.51 | preview=[]
+2026-06-19 19:51:36 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | no_prs | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | elapsed_ms=3346.01
+2026-06-19 19:51:36 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=0 | elapsed_ms=3367.64
+2026-06-19 19:51:36 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=3396.08
+2026-06-19 19:51:36 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:51:36 | INFO | api | API CALL | GET /release
+2026-06-19 19:51:36 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:51:36 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:51:36 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:51:36 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:51:36 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:51:36 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:51:36 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:51:36 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:51:44 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:51:44 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=1999 | elapsed_ms=7642.0
+2026-06-19 19:51:44 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=7650.46
+2026-06-19 19:51:44 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=7653.18
+2026-06-19 19:51:44 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=7664.01
+2026-06-19 19:51:44 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=7670.37
+2026-06-19 19:52:12 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 19:52:12 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:52:12 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:52:12 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:52:12 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:12 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=850.28 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:52:13 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:52:13 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:14 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1217.73 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 19:52:14 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2079.45
+2026-06-19 19:52:14 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2090.71
+2026-06-19 19:52:14 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=2097.26
+2026-06-19 19:52:14 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:52:14 | INFO | api | API CALL | GET /release
+2026-06-19 19:52:14 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:52:14 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:52:14 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:52:14 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:52:14 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:52:14 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:52:14 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:52:14 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:52:21 | INFO | ui | UI POST | path=/mcp/github/pr-review | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pr_number': 1}
+2026-06-19 19:52:21 | INFO | api | API CALL | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:52:21 | INFO | github_mcp_agent | AGENT | pr_review | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:52:21 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:52:21 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:22 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:52:22 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2245 | elapsed_ms=8079.17
+2026-06-19 19:52:22 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8087.53
+2026-06-19 19:52:22 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8090.17
+2026-06-19 19:52:22 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8101.31
+2026-06-19 19:52:22 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8107.36
+2026-06-19 19:52:22 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=835.1 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:52:22 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pull_number': 1, 'method': 'get'}
+2026-06-19 19:52:22 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pull_number": 1,
+  "method": "get"
+}
+2026-06-19 19:52:22 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:52:23 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=752.26 | preview=missing required parameter: pullNumber
+2026-06-19 19:52:23 | INFO | tools | TOOLS | security.scan_text | chars=38
+2026-06-19 19:52:23 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=165 | system_chars=264 | max_tokens=1400
+2026-06-19 19:52:26 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:52:26 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=840 | elapsed_ms=3258.2
+2026-06-19 19:52:26 | INFO | github_mcp_agent | AGENT | pr_review | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=4860.78
+2026-06-19 19:52:26 | INFO | api | API SUCCESS | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=4871.22
+2026-06-19 19:52:26 | INFO | ui | UI POST SUCCESS | path=/mcp/github/pr-review | status=200 | elapsed_ms=4879.19
+2026-06-19 19:52:26 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:52:26 | INFO | api | API CALL | GET /release
+2026-06-19 19:52:26 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:52:26 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:52:26 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:52:26 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:52:26 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:52:26 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:52:26 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:52:26 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:52:35 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:52:35 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2115 | elapsed_ms=8938.59
+2026-06-19 19:52:35 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8948.0
+2026-06-19 19:52:35 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8951.06
+2026-06-19 19:52:35 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8962.09
+2026-06-19 19:52:35 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8968.65
+2026-06-19 19:56:16 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:56:25 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:56:56 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:56:56 | INFO | api | API CALL | GET /release
+2026-06-19 19:56:56 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:56:56 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:56:56 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:56:56 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:56:56 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:56:56 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:56:56 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:56:56 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:57:04 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:57:04 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2337 | elapsed_ms=8547.97
+2026-06-19 19:57:04 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8558.27
+2026-06-19 19:57:04 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8561.51
+2026-06-19 19:57:04 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8573.15
+2026-06-19 19:57:04 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8612.33
+2026-06-19 19:57:16 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:16 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:16 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:57:16 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:57:16 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:16 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:57:16 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:57:16 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:57:16 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:57:16 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:57:17 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 19:57:17 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:57:17 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:57:17 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:57:17 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:18 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=821.83 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:57:18 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 19:57:18 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:19 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1283.49 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 19:57:19 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2119.15
+2026-06-19 19:57:19 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2135.78
+2026-06-19 19:57:19 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=2142.8
+2026-06-19 19:57:19 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:19 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:19 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:57:19 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:57:19 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:19 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:57:19 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:57:19 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:57:19 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:57:19 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:57:23 | INFO | ui | UI POST | path=/mcp/github/pr-review | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pr_number': 1}
+2026-06-19 19:57:23 | INFO | api | API CALL | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:57:23 | INFO | github_mcp_agent | AGENT | pr_review | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:57:23 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 19:57:23 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:24 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=814.74 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 19:57:24 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'get'}
+2026-06-19 19:57:24 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get"
+}
+2026-06-19 19:57:24 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 19:57:24 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:57:24 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2062 | elapsed_ms=8571.21
+2026-06-19 19:57:24 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=8580.9
+2026-06-19 19:57:24 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=8584.66
+2026-06-19 19:57:24 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8597.53
+2026-06-19 19:57:24 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=8604.95
+2026-06-19 19:57:26 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=1348.06 | preview={"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"mergeable_state":"clean","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"additions":1566,"deletions":216,"changed_files":54,"commits":1,"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}
+2026-06-19 19:57:26 | INFO | tools | TOOLS | security.scan_text | chars=757
+2026-06-19 19:57:26 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=884 | system_chars=264 | max_tokens=1400
+2026-06-19 19:57:32 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:57:32 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2186 | elapsed_ms=12554.47
+2026-06-19 19:57:32 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=12564.68
+2026-06-19 19:57:32 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=12567.53
+2026-06-19 19:57:32 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=12578.86
+2026-06-19 19:57:32 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=12585.95
+2026-06-19 19:57:40 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:57:40 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2288 | elapsed_ms=14235.95
+2026-06-19 19:57:40 | INFO | github_mcp_agent | AGENT | pr_review | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=16416.51
+2026-06-19 19:57:40 | INFO | api | API SUCCESS | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=16428.29
+2026-06-19 19:57:40 | INFO | ui | UI POST SUCCESS | path=/mcp/github/pr-review | status=200 | elapsed_ms=16436.62
+2026-06-19 19:57:40 | INFO | ui | UI GET | path=/release | params=None
+2026-06-19 19:57:40 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:40 | INFO | tools | TOOLS | registry.build | tools=['cicd.read_logs', 'jira.get_issue', 'jira.list_sprint_issues', 'security.scan_text']
+2026-06-19 19:57:40 | INFO | sdlc_agent | SDLC | release_readiness | start
+2026-06-19 19:57:40 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | start
+2026-06-19 19:57:40 | INFO | tools | TOOLS | jira.list_sprint_issues | start
+2026-06-19 19:57:40 | INFO | tools | TOOLS | jira.load_issues | path=D:\AI\ai-sdlc-command-center\app\data\mock_jira.json
+2026-06-19 19:57:40 | INFO | tools | TOOLS | cicd.read_logs | path=D:\AI\ai-sdlc-command-center\app\data\ci_logs.txt
+2026-06-19 19:57:40 | INFO | tools | TOOLS | cicd.read_logs | failure_count=3 | lines=6
+2026-06-19 19:57:40 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=1869 | system_chars=206 | max_tokens=700
+2026-06-19 19:57:50 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 19:57:50 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=2677 | elapsed_ms=10301.94
+2026-06-19 19:57:50 | INFO | sdlc_agent | SDLC | analyze_sprint_risk | success | risk_score=48 | risk_level=Medium | elapsed_ms=10311.38
+2026-06-19 19:57:50 | INFO | sdlc_agent | SDLC | release_readiness | success | status=Not Ready | risk_score=48 | blockers=3 | elapsed_ms=10314.36
+2026-06-19 19:57:50 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=10325.58
+2026-06-19 19:57:50 | INFO | ui | UI GET SUCCESS | path=/release | status=200 | elapsed_ms=10352.97
+2026-06-19 20:12:14 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 20:12:25 | INFO | ui | UI | load_repos | owner=chetan-kumar-08
+2026-06-19 20:12:25 | INFO | ui | UI GET | path=/mcp/github/repos | params={'owner': 'chetan-kumar-08'}
+2026-06-19 20:12:25 | INFO | api | API CALL | GET /mcp/github/repos | owner=chetan-kumar-08
+2026-06-19 20:12:25 | INFO | github_mcp_agent | AGENT | list_repositories | start | owner=chetan-kumar-08
+2026-06-19 20:12:25 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 20:12:25 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:26 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=759.53 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:26 | INFO | github_mcp_calls | MCP CALL | tool=search_repositories | args={
+  "query": "user:chetan-kumar-08"
+}
+2026-06-19 20:12:26 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:27 | INFO | github_mcp_calls | MCP RESULT | tool=search_repositories | elapsed_ms=1267.03 | preview={"total_count":2,"incomplete_results":false,"items":[{"id":1274097319,"name":"ai-sdlc-command-center","full_name":"chetan-kumar-08/ai-sdlc-command-center","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center","stargazers_count":0,"forks_count":0,"open_issues_count":1,"updated_at":"2026-06-19T07:11:40Z","created_at":"2026-06-19T07:11:35Z","private":true,"fork":false,"archived":false,"default_branch":"main"},{"id":1274086186,"name":"sdlc-sample-project","full_name":"chetan-kumar-08/sdlc-sample-project","html_url":"https://github.com/chetan-kumar-08/sdlc-sample-project","language":"Java","stargazers_count":0,"forks_count":0,"open_issues_count":0,"updated_at":"2026-06-19T06:58:29Z","created_at":"2026-06-19T06:57:47Z","private":false,"fork":false,"archived":false,"default_branch":"main"}]}
+2026-06-19 20:12:27 | INFO | github_mcp_agent | AGENT | list_repositories | success | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2039.7
+2026-06-19 20:12:27 | INFO | api | API SUCCESS | GET /mcp/github/repos | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2051.66
+2026-06-19 20:12:27 | INFO | ui | UI GET SUCCESS | path=/mcp/github/repos | status=200 | elapsed_ms=2077.1
+2026-06-19 20:12:27 | INFO | ui | UI | load_repos | owner=chetan-kumar-08 | repo_count=2
+2026-06-19 20:12:34 | INFO | ui | UI GET | path=/mcp/github/pull-requests | params={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center'}
+2026-06-19 20:12:34 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 20:12:34 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=784.77 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP CALL | tool=list_pull_requests | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "state": "open"
+}
+2026-06-19 20:12:34 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:36 | INFO | github_mcp_calls | MCP RESULT | tool=list_pull_requests | elapsed_ms=1200.67 | preview=[{"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}]
+2026-06-19 20:12:36 | INFO | github_mcp_agent | AGENT | list_open_pull_requests | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=1997.21
+2026-06-19 20:12:36 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2008.36
+2026-06-19 20:12:36 | INFO | ui | UI GET SUCCESS | path=/mcp/github/pull-requests | status=200 | elapsed_ms=2015.83
+2026-06-19 20:12:40 | INFO | ui | UI POST | path=/mcp/github/pr-review | payload={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pr_number': 1}
+2026-06-19 20:12:40 | INFO | api | API CALL | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 20:12:41 | INFO | github_mcp_agent | AGENT | pr_review | start | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP LIST_TOOLS | starting
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP LIST_TOOLS | success | elapsed_ms=790.4 | tool_count=43 | tools=actions_get, actions_list, actions_run_trigger, add_comment_to_pending_review, add_issue_comment, add_reply_to_pull_request_comment, create_branch, create_or_update_file, create_pull_request, create_repository, delete_file, fork_repository, get_code_scanning_alert, get_commit, get_file_contents, get_job_logs, get_label, get_latest_release, get_release_by_tag, get_tag, issue_read, issue_write, list_branches, list_code_scanning_alerts, list_commits, list_issue_types, list_issues, list_pull_requests, list_releases, list_repository_collaborators, list_tags, merge_pull_request, pull_request_read, pull_request_review_write, push_files, search_code, search_commits, search_issues, search_pull_requests, search_repositories, sub_issue_write, update_pull_request, update_pull_request_branch
+2026-06-19 20:12:41 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=get | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'get'}
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get"
+}
+2026-06-19 20:12:41 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=1267.24 | preview={"number":1,"title":"SDLC CODE","state":"open","draft":false,"merged":false,"mergeable_state":"clean","html_url":"https://github.com/chetan-kumar-08/ai-sdlc-command-center/pull/1","user":{"login":"chetan-kumar-08","id":295035859,"profile_url":"https://github.com/chetan-kumar-08","avatar_url":"https://avatars.githubusercontent.com/u/295035859?v=4"},"head":{"ref":"developer","sha":"498575385a6ba8cdc8d37b0554286bc1eae69ded","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"base":{"ref":"main","sha":"dfb73bc685236d0d0f3dcdf217924f7d69c8f3e8","repo":{"full_name":"chetan-kumar-08/ai-sdlc-command-center"}},"additions":1566,"deletions":216,"changed_files":54,"commits":1,"created_at":"2026-06-19T14:22:06Z","updated_at":"2026-06-19T14:22:06Z"}
+2026-06-19 20:12:43 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=files | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'files'}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "files"
+}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=713.76 | preview=unknown method: files
+2026-06-19 20:12:43 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=get_files | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'get_files'}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "get_files"
+}
+2026-06-19 20:12:43 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:45 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=1926.13 | preview=[{"filename":".gitignore","status":"modified","additions":5,"deletions":216,"changes":221,"patch":"@@ -1,218 +1,7 @@\n-# Byte-compiled / optimized / DLL files\n+.venv/\n __pycache__/\n-*.py[codz]\n-*$py.class\n-\n-# C extensions\n-*.so\n-\n-# Distribution / packaging\n-.Python\n-build/\n-develop-eggs/\n-dist/\n-downloads/\n-eggs/\n-.eggs/\n-lib/\n-lib64/\n-parts/\n-sdist/\n-var/\n-wheels/\n-share/python-wheels/\n-*.egg-info/\n-.installed.cfg\n-*.egg\n-MANIFEST\n-\n-# PyInstaller\n-#   Usually these files are written by a python script from a template\n-#   before PyInstaller builds the exe, so as to inject date/other infos into it.\n-*.manifest\n-*.spec\n-\n-# Installer logs\n-pip-log.txt\n-pip-delete-this-directory.txt\n-\n-# Unit test / coverage reports\n-htmlcov/\n-.tox/\n-.nox/\n-.coverage\n-.coverage.*\n-.cache\n-nosetests.xml\n-coverage.xml\n-*.cover\n-*.py.cover\n-.hypothesis/\n-.pytest_cache/\n-cover/\n-\n-# Translations\n-*.mo\n-*.pot\n-\n-# Django stuff:\n-*.log\n-local_settings.py\n-db.sqlite3\n-db.sqlite3-journal\n-\n-# Flask stuff:\n-instance/\n-.webassets-cache\n-\n-# Scrapy stuff:\n-.scrapy\n-\n-# Sphinx documentation\n-docs/_build/\n-\n-# PyBuilder\n-.pybuilder/\n-target/\n-\n-# Jupyter Notebook\n-.ipynb_checkpoints\n-\n-# IPython\n-profile_default/\n-ipython_config.py\n-\n-# pyenv\n-#   For a library or package, you might want to ignore these files since the code is\n-#   intended to run in multiple environments; otherwise, check them in:\n-# .python-version\n-\n-# pipenv\n-#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.\n-#   However, in case of collaboration, if having platform-specific dependencies or dependencies\n-#   having no cross-platform support, pipenv may install dependencies that don't work, or not\n-#   install all needed dependencies.\n-# Pipfile.lock\n-\n-# UV\n-#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.\n-#   This is especially recommended for binary packages to ensure reproducibility, and is more\n-#   commonly ignored for libraries.\n-# uv.lock\n-\n-# poetry\n-#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.\n-#   This is especially recommended for binary packages to ensure reproducibility, and is more\n-#   commonly ignored for libraries.\n-#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control\n-# poetry.lock\n-# poetry.toml\n-\n-# pdm\n-#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.\n-#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.\n-#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control\n-# pdm.lock\n-# pdm.toml\n-.pdm-python\n-.pdm-build/\n-\n-# pixi\n-#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.\n-# pixi.lock\n-#   Pixi creates a virtual envi
+2026-06-19 20:12:45 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=commits | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'commits'}
+2026-06-19 20:12:45 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "commits"
+}
+2026-06-19 20:12:45 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:46 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=798.96 | preview=unknown method: commits
+2026-06-19 20:12:46 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=comments | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'comments'}
+2026-06-19 20:12:46 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "comments"
+}
+2026-06-19 20:12:46 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:47 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=808.2 | preview=unknown method: comments
+2026-06-19 20:12:47 | INFO | github_mcp_agent | AGENT | pr_review | read_pr_candidate | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | method=reviews | args={'owner': 'chetan-kumar-08', 'repo': 'ai-sdlc-command-center', 'pullNumber': 1, 'method': 'reviews'}
+2026-06-19 20:12:47 | INFO | github_mcp_calls | MCP CALL | tool=pull_request_read | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "pullNumber": 1,
+  "method": "reviews"
+}
+2026-06-19 20:12:47 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:48 | INFO | github_mcp_calls | MCP RESULT | tool=pull_request_read | elapsed_ms=798.57 | preview=unknown method: reviews
+2026-06-19 20:12:48 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "/n-.cache/n-nosetests.xml/n-coverage.xml"
+}
+2026-06-19 20:12:48 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:50 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2189.26 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:50 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": ".py.cover/n-.hypothesis//n-.py"
+}
+2026-06-19 20:12:50 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:52 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2152.26 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:52 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": ".log/n-local_settings.py/n-db.sqlite3/n-db.sql"
+}
+2026-06-19 20:12:52 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:54 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2281.72 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:54 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "PyBuilder/n-.py"
+}
+2026-06-19 20:12:54 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:57 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2382.36 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:57 | INFO | github_mcp_calls | MCP CALL | tool=get_file_contents | args={
+  "owner": "chetan-kumar-08",
+  "repo": "ai-sdlc-command-center",
+  "path": "IPython/n-profile_default//n-ipython_config.py"
+}
+2026-06-19 20:12:57 | INFO | github_mcp_calls | MCP SERVER PARAMS | image=ghcr.io/github/github-mcp-server | toolsets=repos,pull_requests,issues,actions,code_security | transport=stdio/docker
+2026-06-19 20:12:59 | INFO | github_mcp_calls | MCP RESULT | tool=get_file_contents | elapsed_ms=2086.56 | preview=Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository.
+2026-06-19 20:12:59 | INFO | tools | TOOLS | security.scan_text | chars=11146
+2026-06-19 20:12:59 | INFO | tools | TOOLS | security.scan_text | findings=1
+2026-06-19 20:12:59 | INFO | llm | LLM CALL | model=llama3.1:8b | user_chars=12119 | system_chars=264 | max_tokens=1400
+2026-06-19 20:13:15 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-19 20:13:15 | INFO | llm | LLM RESULT | model=llama3.1:8b | output_chars=1870 | elapsed_ms=15772.88
+2026-06-19 20:13:15 | INFO | github_mcp_agent | AGENT | pr_review | success | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=High | findings=1 | changed_paths=['/n-.cache/n-nosetests.xml/n-coverage.xml', '.py.cover/n-.hypothesis//n-.py', '.log/n-local_settings.py/n-db.sqlite3/n-db.sql', 'PyBuilder/n-.py', 'IPython/n-profile_default//n-ipython_config.py', '.sage.py', 'mypy/n-.mypy_cache//n-.dmypy.json/n-dmypy.js', 'checker/n-.py'] | context_blocks=6 | file_contexts=5 | elapsed_ms=34057.98
+2026-06-19 20:13:15 | INFO | api | API SUCCESS | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=High | findings=1 | elapsed_ms=34069.18

@@ -1,0 +1,72 @@
+2026-06-19 19:27:09 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:27:39 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:28:00 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:28:20 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:32:03 | INFO | api | API CALL | GET /mcp/github/repos | owner=chetan-kumar-08
+2026-06-19 19:32:05 | INFO | api | API SUCCESS | GET /mcp/github/repos | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2561.46
+2026-06-19 19:32:07 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:32:07 | INFO | api | API CALL | GET /release
+2026-06-19 19:32:18 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=11826.08
+2026-06-19 19:42:39 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:43:21 | INFO | api | API CALL | GET /mcp/github/repos | owner=chetan-kumar-08
+2026-06-19 19:43:24 | INFO | api | API SUCCESS | GET /mcp/github/repos | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2404.91
+2026-06-19 19:43:24 | INFO | api | API CALL | GET /release
+2026-06-19 19:43:31 | INFO | api | API CALL | GET /release
+2026-06-19 19:43:34 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=10870.54
+2026-06-19 19:43:42 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=11060.37
+2026-06-19 19:44:00 | INFO | api | API CALL | GET /release
+2026-06-19 19:44:00 | INFO | api | API CALL | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | question_chars=48
+2026-06-19 19:44:10 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9674.98
+2026-06-19 19:44:24 | INFO | api | API SUCCESS | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=23839.33
+2026-06-19 19:44:24 | INFO | api | API CALL | GET /release
+2026-06-19 19:44:34 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9609.67
+2026-06-19 19:46:30 | INFO | api | API CALL | GET /release
+2026-06-19 19:46:38 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=7716.2
+2026-06-19 19:47:03 | INFO | api | API CALL | GET /release
+2026-06-19 19:47:03 | INFO | api | API CALL | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | question_chars=58
+2026-06-19 19:47:11 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=7823.66
+2026-06-19 19:47:14 | INFO | api | API SUCCESS | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | sources=0 | tools=['search_code'] | elapsed_ms=10377.33
+2026-06-19 19:47:14 | INFO | api | API CALL | GET /release
+2026-06-19 19:47:23 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9457.59
+2026-06-19 19:48:32 | INFO | api | API CALL | GET /release
+2026-06-19 19:48:34 | INFO | api | API CALL | GET /release
+2026-06-19 19:48:41 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8440.07
+2026-06-19 19:48:51 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=16268.95
+2026-06-19 19:49:28 | INFO | api | API CALL | GET /release
+2026-06-19 19:49:28 | INFO | api | API CALL | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | question_chars=48
+2026-06-19 19:49:37 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8938.52
+2026-06-19 19:49:47 | INFO | api | API SUCCESS | POST /mcp/github/rag-qa | owner=chetan-kumar-08 | repo=sdlc-sample-project | sources=3 | tools=['search_code', 'get_file_contents'] | elapsed_ms=18879.49
+2026-06-19 19:49:47 | INFO | api | API CALL | GET /release
+2026-06-19 19:49:56 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=9027.55
+2026-06-19 19:51:33 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:51:36 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=0 | elapsed_ms=3367.64
+2026-06-19 19:51:36 | INFO | api | API CALL | GET /release
+2026-06-19 19:51:44 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=7664.01
+2026-06-19 19:52:12 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:52:14 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2090.71
+2026-06-19 19:52:14 | INFO | api | API CALL | GET /release
+2026-06-19 19:52:21 | INFO | api | API CALL | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:52:22 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8101.31
+2026-06-19 19:52:26 | INFO | api | API SUCCESS | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=4871.22
+2026-06-19 19:52:26 | INFO | api | API CALL | GET /release
+2026-06-19 19:52:35 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8962.09
+2026-06-19 19:56:16 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:56:25 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 19:56:56 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:04 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8573.15
+2026-06-19 19:57:16 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:17 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 19:57:19 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2135.78
+2026-06-19 19:57:19 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:23 | INFO | api | API CALL | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
+2026-06-19 19:57:24 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=8597.53
+2026-06-19 19:57:32 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=12578.86
+2026-06-19 19:57:40 | INFO | api | API SUCCESS | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1 | risk=Medium | findings=1 | elapsed_ms=16428.29
+2026-06-19 19:57:40 | INFO | api | API CALL | GET /release
+2026-06-19 19:57:50 | INFO | api | API SUCCESS | GET /release | status=Not Ready | risk_score=48 | elapsed_ms=10325.58
+2026-06-19 20:12:14 | INFO | api | APPLICATION STARTUP | app=AI SDLC Command Center | default_owner=chetan-kumar-08
+2026-06-19 20:12:25 | INFO | api | API CALL | GET /mcp/github/repos | owner=chetan-kumar-08
+2026-06-19 20:12:27 | INFO | api | API SUCCESS | GET /mcp/github/repos | owner=chetan-kumar-08 | repo_count=2 | elapsed_ms=2051.66
+2026-06-19 20:12:34 | INFO | api | API CALL | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center
+2026-06-19 20:12:36 | INFO | api | API SUCCESS | GET /mcp/github/pull-requests | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_count=1 | elapsed_ms=2008.36
+2026-06-19 20:12:40 | INFO | api | API CALL | POST /mcp/github/pr-review | owner=chetan-kumar-08 | repo=ai-sdlc-command-center | pr_number=1
